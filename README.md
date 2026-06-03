@@ -1,6 +1,6 @@
 # NotesQuiz 📚
 
-An AI-powered flashcard and quiz generator built for students who actually want to pass.
+An AI-powered flashcard and quiz generator built for students who actually want to improve their graes.
 
 ## What it does
 
